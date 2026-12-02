@@ -1,0 +1,14 @@
+{
+  "name": "fair-rent-split",
+  "version": "1.0.0",
+  "description": "Split rent fairly between roommates by income, room size, or a blend. Sums to the cent.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/fair-rent-split/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}

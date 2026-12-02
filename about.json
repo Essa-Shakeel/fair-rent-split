@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Splits rent and utilities equally, by income, by room size, or by a blend of the two",
+    "Common area share of the bill, split equally among housemates",
+    "Private bath bonus that raises that room's weight",
+    "Largest-remainder rounding so every share is in cents and the shares add up to the bill",
+    "Donut chart and table of each person's monthly share"
+  ],
+  "how": "Each person gets a fraction of the bill: equal `1 / people`, by income `income / total income`, or by room `(1 - common) x room weight / total weight + common / people`. A blend averages the income and room fractions. Shares are rounded to cents with the largest-remainder method, so they sum to the bill exactly.",
+  "topics": ["roommates", "rent-split", "budgeting", "personal-finance", "shared-expenses"]
+}
